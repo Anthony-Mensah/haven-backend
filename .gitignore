@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+haven-venv/
+venv/
+env/
+ENV/
+
+# Database (keep your local data local)
+*.sqlite3
+
+# Django Secret/Environment Variables
+.env
+
+# Static & Media
+static/
+media/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS specific files
+.DS_Store
+Thumbs.db
